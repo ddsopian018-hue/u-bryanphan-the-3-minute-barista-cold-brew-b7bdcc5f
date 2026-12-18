@@ -1,9 +1,9 @@
-/* 1:8 no-squeeze paper-strain cold brew concentrate. */
+/* 92C hot-bloom + 0.5g salt-pinch, 1:8 fridge steep: bloom wakes extraction, salt and no-squeeze paper filtering keep bitterness out. */
 const fs = require("fs");
 const path = require("path");
 
 const text =
-  "100g coarse sea-salt-ground coffee + 800g cold water in jar; stir 10s. Cover, steep 14h room temp. Strain via paper, never squeeze grounds. Dilute 1:2 concentrate:water over ice.";
+  "100g coarse (sea-salt) coffee + 0.5g salt in jar. Bloom: 200g 92C water, stir 15s. Add 600g cold water (1:8), steep 16h in fridge. Paper-filter; no squeezing. Dilute 1:2 over ice.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 fs.mkdirSync(outDir, { recursive: true });
